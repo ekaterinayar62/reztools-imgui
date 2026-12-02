@@ -2,6 +2,36 @@
 
 A standalone C++20 desktop interface showcase built with Dear ImGui, Win32 and Direct3D 11.
 
+## Interface preview
+
+Actual screenshots from the project's local UI showcase. Some captures are from earlier interface revisions.
+
+<div align="center">
+  <img src="docs/screenshots/home.png" width="100%" alt="Home dashboard" />
+  <br />
+  <sub>Home dashboard</sub>
+</div>
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/screenshots/hud.png" alt="HUD settings" width="100%" /><br /><b>HUD settings</b></td>
+    <td width="50%" align="center"><img src="docs/screenshots/inspector.png" alt="Widget inspector" width="100%" /><br /><b>Widget inspector</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/screenshots/configs.png" alt="Configuration presets" width="100%" /><br /><b>Configuration presets</b></td>
+    <td width="50%" align="center"><img src="docs/screenshots/plugins.png" alt="Plugin catalog mockup" width="100%" /><br /><b>Plugin catalog mockup</b></td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="docs/screenshots/showcase.png" width="100%" alt="Local HUD widget showcase" />
+  <br />
+  <sub>Full desktop showcase with simulated HUD widgets</sub>
+</div>
+
+
 ## Features
 
 - Custom light-themed interface with sidebar navigation, cards and settings panels.
