@@ -73,5 +73,3 @@ src/       Application, renderer and UI implementation
 assets/    Embedded visual resources and font notices
 CMakeLists.txt
 ```
-
-Third-party resource information is available in [assets/THIRD_PARTY_NOTICES.md](assets/THIRD_PARTY_NOTICES.md).
