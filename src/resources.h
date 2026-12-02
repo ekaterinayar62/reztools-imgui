@@ -1,0 +1,5 @@
+#define IDR_INTER 101
+#define IDR_SEMIBOLD 102
+#define IDR_DISPLAY 103
+#define IDR_ICONS 104
+#define IDR_SPRITES 105

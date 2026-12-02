@@ -1,0 +1,7 @@
+#include "resources.h"
+
+IDR_INTER RCDATA "assets/Inter-Regular.ttf"
+IDR_SEMIBOLD RCDATA "assets/Inter-Semibold.ttf"
+IDR_DISPLAY RCDATA "assets/Inter-Display.ttf"
+IDR_ICONS RCDATA "assets/FontAwesome-Solid.ttf"
+IDR_SPRITES RCDATA "assets/Minecraft-1.21.4.png"
